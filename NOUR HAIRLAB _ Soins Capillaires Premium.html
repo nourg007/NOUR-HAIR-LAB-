@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<!-- saved from url=(0060)file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOUR HAIRLAB | Soins Capillaires Premium</title>
+    <link rel="stylesheet" href="./NOUR HAIRLAB _ Soins Capillaires Premium_files/styles.css">
+<style>
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideOut {
+            from {
+                transform: translateX(0);
+                opacity: 1;
+            }
+            to {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+        }
+    </style></head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🌿 NOUR HAIRLAB</h1>
+                    <p class="brand-signature">✨ Cheveux Parfaits Garantis ✨</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#home">Accueil</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#offers">Offres</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#shop">Boutique</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#about">À propos</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#contact">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <button id="cart-btn">🛒 Panier (<span id="cart-count">0</span>)</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Révélez la force de vos cheveux avec NOUR HAIRLAB</h2>
+                <p>Gamme premium à base de Rosemary et Huile d'Amande Douce pour une chevelure éclatante.</p>
+                <button class="cta-btn" onclick="document.getElementById(&#39;shop&#39;).scrollIntoView({behavior: &#39;smooth&#39;})">Découvrir la collection</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/500x400?text=Rosemary+Amande+Douce" alt="Produits NOUR HAIRLAB">
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="shop" class="shop">
+            <div class="shop-header">
+                <h2>Notre Gamme Rosemary &amp; Amande Douce</h2>
+                <p class="guarantee">✨ Cheveux Parfaits Garantis ✨</p>
+            </div>
+            
+            <div class="product-grid" id="product-list"><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/shampoing.jpg" alt="Shampoing Rosemary &amp; Amande Douce">
+            <h3>Shampoing Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Appliquez une petite quantité sur cheveux mouillés, massez doucement le cuir chevelu pendant 2-3 minutes pour activer les ingrédients naturels, puis rincez abondamment à l'eau tiède. Utilisez 2-3 fois par semaine pour des résultats optimaux.<br><br>Bienfaits: Ce shampoing nettoie en profondeur sans agresser le cuir chevelu, apporte une brillance naturelle aux cheveux, fortifie les racines et stimule la croissance capillaire grâce aux propriétés du romarin et de l'huile d'amande douce.<br><br>Ingrédients: Eau distillée, extrait de romarin bio, huile d'amande douce pressée à froid, tensioactifs doux d'origine végétale, glycérine végétale, huile essentielle de romarin, conservateurs naturels (leucidal), parfum naturel.</p>
+            <span class="price">120.00 DHS</span>
+            <button onclick="addToCart(1)">Ajouter au panier</button>
+        </article><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/conditionneur.jpg" alt="Conditionneur Rosemary &amp; Amande Douce">
+            <h3>Conditionneur Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Après le shampoing, appliquez généreusement sur les longueurs et les pointes, laissez poser 3-5 minutes pour une pénétration optimale des ingrédients, puis rincez à l'eau fraîche pour sceller les écailles et maximiser la brillance.<br><br>Bienfaits: Nourrit intensément les cheveux en profondeur, démêle facilement, apporte une hydratation durable, réduit les frisottis et laisse les cheveux doux, souples et faciles à coiffer.<br><br>Ingrédients: Eau distillée, huile d'amande douce pressée à froid, extrait de romarin bio, beurre de karité, protéines de soie hydrolysées, huile essentielle de romarin, émulsifiant végétal, conservateurs naturels (germall plus), parfum naturel.</p>
+            <span class="price">120.00 DHS</span>
+            <button onclick="addToCart(2)">Ajouter au panier</button>
+        </article><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/masque.jpg" alt="Masque Capillaire Rosemary &amp; Amande Douce">
+            <h3>Masque Capillaire Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Appliquez sur cheveux propres et essorés, répartissez uniformément des racines aux pointes, laissez poser 10-15 minutes (ou plus longtemps pour un traitement intensif), puis rincez abondamment. Utilisez 1-2 fois par semaine.<br><br>Bienfaits: Répare les cheveux abîmés en profondeur, restaure la fibre capillaire, apporte une nutrition intense, réduit les cassures, améliore l'élasticité et laisse les cheveux revitalisés et pleins de vitalité.<br><br>Ingrédients: Eau distillée, huile d'amande douce pressée à froid, extrait de romarin bio, beurre de cacao, protéines de blé hydrolysées, huile essentielle de romarin, émulsifiant végétal, conservateurs naturels (phenonip), parfum naturel.</p>
+            <span class="price">150.00 DHS</span>
+            <button onclick="addToCart(3)">Ajouter au panier</button>
+        </article><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/huile.jpg" alt="Huile Capillaire Rosemary &amp; Amande Douce">
+            <h3>Huile Capillaire Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Appliquez quelques gouttes sur cheveux secs ou humides, massez doucement le cuir chevelu et répartissez sur les longueurs. Laissez agir sans rincer pour une protection quotidienne, ou utilisez comme traitement avant le shampoing en laissant poser 30 minutes.<br><br>Bienfaits: Protège les cheveux des agressions extérieures (chaleur, pollution), nourrit intensément sans alourdir, apporte une brillance exceptionnelle, facilite le coiffage et prévient les pointes fourchues.<br><br>Ingrédients: Huile d'amande douce pressée à froid 100%, extrait de romarin bio concentré, huile essentielle de romarin pure, conservateurs naturels (vitamine E), parfum naturel subtil.</p>
+            <span class="price">160.00 DHS</span>
+            <button onclick="addToCart(4)">Ajouter au panier</button>
+        </article><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/kit-complet.jpg" alt="Kit Complet Rosemary &amp; Amande Douce">
+            <h3>Kit Complet Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Suivez les instructions individuelles de chaque produit : commencez par le shampoing, appliquez le conditionneur, utilisez le masque en traitement hebdomadaire. Ce kit offre une routine complète pour des soins quotidiens et hebdomadaires.<br><br>Bienfaits: Routine complète de soins capillaires naturels offrant nettoyage, nutrition, réparation et protection. Résultats visibles dès les premières utilisations avec des cheveux plus forts, brillants et sains.<br><br>Ingrédients: Combinaison des ingrédients de tous les produits du kit - extrait de romarin bio, huile d'amande douce pressée à froid, huiles essentielles pures, conservateurs naturels, parfums naturels.</p>
+            <span class="price">350.00 DHS</span>
+            <button onclick="addToCart(5)">Ajouter au panier</button>
+        </article><article class="product-card">
+            <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/kit-premium.jpg" alt="Kit Premium Rosemary &amp; Amande Douce">
+            <h3>Kit Premium Rosemary &amp; Amande Douce</h3>
+            <p>Méthode d'utilisation: Routine complète intégrant tous les produits : shampoing + conditionneur quotidiens, masque hebdomadaire, huile quotidienne ou en traitement. Pour des résultats optimaux, suivez l'ordre recommandé.<br><br>Bienfaits: Soins complets premium offrant une transformation capillaire totale - nettoyage, hydratation, réparation profonde et protection maximale. Cheveux parfaits garantis avec une formule synergique de tous les ingrédients naturels.<br><br>Ingrédients: Ensemble complet des ingrédients premium : extrait de romarin bio concentré, huile d'amande douce pure, huiles essentielles de romarin, beurres végétaux, protéines hydrolysées, conservateurs naturels, parfums naturels.</p>
+            <span class="price">450.00 DHS</span>
+            <button onclick="addToCart(6)">Ajouter au panier</button>
+        </article></div>
+        </section>
+
+        <!-- SPECIAL OFFERS SECTION -->
+        <section id="offers" class="offers">
+            <div class="offers-container">
+                <h3>✨ OFFRES SPÉCIALES ✨</h3>
+                <p class="offer-subtitle">Cheveux Parfaits Garantis - Gamme Complète</p>
+                <div class="mini-products">
+                    <div class="mini-product">
+                        <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/shampoing.jpg" alt="Shampoing">
+                        <p>Shampoing</p>
+                    </div>
+                    <div class="mini-product">
+                        <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/conditionneur.jpg" alt="Conditionneur">
+                        <p>Conditionneur</p>
+                    </div>
+                    <div class="mini-product">
+                        <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/masque.jpg" alt="Masque">
+                        <p>Masque</p>
+                    </div>
+                    <div class="mini-product">
+                        <img src="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/huile.jpg" alt="Huile">
+                        <p>Huile</p>
+                    </div>
+                </div>
+                <p class="offer-text">Pack Complet: Shampoing + Conditionneur + Masque + Huile</p>
+                <p class="offer-price">À partir de <strong>379,99 DHS</strong></p>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+            <h2>À propos de NOUR HAIRLAB</h2>
+            <div class="about-content">
+                <div class="about-header">
+                    <h3 class="brand-promise">Cheveux Parfaits Garantis</h3>
+                </div>
+                <p>NOUR HAIRLAB est une marque premium de soins capillaires à base de Rosemary et Huile d'Amande Douce. Notre gamme exclusive offre des solutions naturelles et efficaces pour révéler la beauté et la force de vos cheveux.</p>
+                <ul class="benefits">
+                    <li>✓ Formule à base de Rosemary &amp; Huile d'Amande Douce</li>
+                    <li>✓ Ingrédients 100% naturels et purs</li>
+                    <li>✓ Sans chemicals agressifs</li>
+                    <li>✓ Résultats visibles dès la 1ère utilisation</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact">
+            <h2>Nous contacter</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Votre nom" required="">
+                <input type="email" placeholder="Votre email" required="">
+                <textarea placeholder="Votre message" rows="5" required=""></textarea>
+                <button type="submit" class="submit-btn">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- CART MODAL -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Votre Panier</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Total: <span id="total-price">0,00</span> DHS</h3>
+            </div>
+            <button class="checkout-btn">Procéder au paiement</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>NOUR HAIRLAB</h4>
+                <p>Gamme premium à base de Rosemary et Huile d'Amande Douce.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#home">Accueil</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#shop">Boutique</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#about">À propos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Service Client</h4>
+                <ul>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">Livraison</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">Retours</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">Mentions Légales</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">Conditions d'utilisation</a></li>
+                    <li><a href="file:///C:/Users/HP/Desktop/NOUR%20HAIRLAB%20HTML/index.html#">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">© 2024 NOUR HAIRLAB - Tous droits réservés.</p>
+    </footer>
+
+    <script src="./NOUR HAIRLAB _ Soins Capillaires Premium_files/script.js"></script>
+
+
+</body></html>
